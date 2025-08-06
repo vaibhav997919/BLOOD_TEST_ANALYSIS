@@ -1,0 +1,6 @@
+streamlit
+google-generativeai
+PyPDF2
+python-dotenv
+google-api-core
+# Note: SQLite3 is included with Python standard library
